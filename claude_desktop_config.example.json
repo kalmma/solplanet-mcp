@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "solplanet": {
+      "command": "python3",
+      "args": ["/absoluut/pad/naar/solplanet_mcp.py"]
+    }
+  }
+}
